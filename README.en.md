@@ -20,3 +20,7 @@ Version 0.1.1 is backward-compatible with the existing configuration format, fou
 The project is not affiliated with Anthropic, OpenAI, Moonshot AI, DeepSeek, or Amazon. Product names are used only to describe compatibility.
 
 Licensed under the [MIT License](LICENSE).
+
+## Support
+
+This project will always be free and open source. If it saved you some time, you can buy me a milk tea on [afdian](https://afdian.com/a/softmutiny) 🧋. Every bit of support goes into the next release.
