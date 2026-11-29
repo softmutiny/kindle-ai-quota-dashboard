@@ -52,6 +52,10 @@ async function collectKimi(config = {}) {
     const token = String(credentials && credentials.access_token || '').trim();
     if (!token) throw new Error('Kimi Code 登录凭据中没有 access_token');
     const baseUrl = String(config.baseUrl || 'https://api.kimi.com/coding/v1').replace(/\/+$/, '');
+    const parsedBaseUrl = new URL(baseUrl);
+    if (parsedBaseUrl.protocol !== 'https:' || !/(^|\.)kimi\.com$/.test(parsedBaseUrl.hostname)) {
+      throw new Error('Kimi baseUrl 必须是 https://*.kimi.com，拒绝发送凭据到其他主机');
+    }
     const payload = await fetchJson(`${baseUrl}/usages`, {
       headers: { Authorization: `Bearer ${token}`, Accept: 'application/json' },
     });
