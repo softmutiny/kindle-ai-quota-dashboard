@@ -1,5 +1,9 @@
 # Kindle AI 额度中控台
 
+<img src="assets/wechat-reward.png" align="right" width="160" alt="微信赞赏码：请作者吃个馒头吧">
+
+> 🥺 永久免费开源。帮到你的话，微信扫右边的码请作者吃个馒头，或者去 [爱发电](https://afdian.com/a/softmutiny)。
+
 把吃灰的 Kindle 变成 AI 额度监控屏。实时显示 Claude、Codex、Kimi、DeepSeek 的用量，外加天气和每日一语。
 
 **不需要同一个 WiFi。** 电脑和 Kindle 可以在不同的网络——数据通过 GitHub Pages 中转，只要两边都能上网就行。这是和 GitHub 上其他类似项目最大的区别：它们大多要求电脑和显示设备在同一个局域网里。
@@ -212,6 +216,3 @@ npm run check
 
 *由社区贡献者共同维护。*
 
-## 请作者喝杯奶茶
-
-这个项目会一直免费开源。如果它帮你省了一点时间，欢迎在 [爱发电](https://afdian.com/a/softmutiny) 请我喝杯奶茶 🧋，你的支持会变成下一个版本里修掉的 bug 和多出来的小细节。
